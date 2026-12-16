@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Anusha 👋
 
-<!--
-**beeramanusha4/Beeramanusha4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech 2nd Year CSE Student
+💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- I am a BTech 2nd Year CSE student.
+- Interested in Software Development.
+- Learning Python, Java and Web Development.
+- Passionate about learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+## 📂 My Projects
+- QuickTicket - Movie Ticket Booking System
+- Student Management System
+- AI-Powered Student Analytics Platform
+
+## 🎯 My Goals
+- Improve my programming skills.
+- Build real-world projects.
+- Learn new technologies.
+- Become a Software Developer.
+
+## 📫 Contact Me
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/beeram-anusha-b140963bb)
+- 📧 Email: [beeramanusha4@gmail.com](mailto:beeramanusha4@gmail.com)
+- 💻 GitHub: [My GitHub Profile](https://github.com/beeramanusha4)
+
+---
+⭐ Thank you for visiting my profile!
